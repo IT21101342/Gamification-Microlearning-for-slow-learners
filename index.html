@@ -380,7 +380,15 @@ h1 em{font-style:normal;
   font-family:'DM Serif Display',serif;color:rgba(255,255,255,.3);
   font-weight:700;letter-spacing:-2px;
 }
-.person-avatar.sup{height:150px;font-size:3.2rem}
+.person-avatar.sup{
+  height:240px;font-size:3.2rem;
+  overflow:hidden;
+}
+.person-avatar.sup img{
+  width:100%;height:100%;object-fit:cover;
+  object-position:center 18%;
+  display:block;
+}
 .av-teal{background:var(--grad)}
 .av-violet{background:linear-gradient(135deg,#7C3AED,#1B4FD8)}
 .av-rose{background:linear-gradient(135deg,#F43F5E,#7C3AED)}
@@ -400,15 +408,6 @@ h1 em{font-style:normal;
   transition:all .2s;
 }
 .person-links a:hover{background:var(--blue);border-color:var(--blue);color:#fff}
-.team-gallery{
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;
-  max-width:520px;margin:0 auto;
-}
-.team-gallery img{
-  width:100%;aspect-ratio:4/5;object-fit:cover;
-  border:1px solid var(--border);border-radius:var(--radius);
-}
-
 /* ── CONTACT ─────────────────────────────────────────────────────── */
 #contact{background:var(--dark)}
 .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:40px}
@@ -1121,7 +1120,9 @@ footer{
 
     <div class="team-cards">
       <div class="person-card card-sup">
-        <div class="person-avatar sup av-teal">DR</div>
+        <div class="person-avatar sup">
+          <img src="https://github.com/user-attachments/assets/5976b003-1147-4e91-ac89-3c2ec666bf5c" alt="Mr. Dinith Primal">
+        </div>
         <div class="person-body">
           <span class="person-role role-sup">Supervisor</span>
           <h3>Mr. Dinith Primal</h3>
@@ -1132,7 +1133,9 @@ footer{
         </div>
       </div>
       <div class="person-card card-student">
-        <div class="person-avatar sup av-violet">RT</div>
+        <div class="person-avatar sup">
+          <img src="https://github.com/user-attachments/assets/1cafcd37-befe-46cf-aaf6-e0fb4a477d0c" alt="Rathnayaka R.M.S.T.">
+        </div>
         <div class="person-body">
           <h3>Rathnayaka R.M.S.T.</h3>
           <p class="institution">IT21101342<br>B.Sc. (Hons) Information Technology<br>SLIIT, Sri Lanka</p>
@@ -1141,10 +1144,6 @@ footer{
           </div>
         </div>
       </div>
-    </div>
-    <div class="team-gallery" aria-label="Team member portraits">
-      <img src="https://github.com/user-attachments/assets/5976b003-1147-4e91-ac89-3c2ec666bf5c" alt="Team member portrait">
-      <img src="https://github.com/user-attachments/assets/1cafcd37-befe-46cf-aaf6-e0fb4a477d0c" alt="Team member portrait">
     </div>
   </div>
 </section>
