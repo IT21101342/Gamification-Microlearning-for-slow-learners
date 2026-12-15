@@ -400,6 +400,14 @@ h1 em{font-style:normal;
   transition:all .2s;
 }
 .person-links a:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.team-gallery{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;
+  max-width:520px;margin:0 auto;
+}
+.team-gallery img{
+  width:100%;aspect-ratio:4/5;object-fit:cover;
+  border:1px solid var(--border);border-radius:var(--radius);
+}
 
 /* ── CONTACT ─────────────────────────────────────────────────────── */
 #contact{background:var(--dark)}
@@ -1133,6 +1141,10 @@ footer{
           </div>
         </div>
       </div>
+    </div>
+    <div class="team-gallery" aria-label="Team member portraits">
+      <img src="https://github.com/user-attachments/assets/5976b003-1147-4e91-ac89-3c2ec666bf5c" alt="Team member portrait">
+      <img src="https://github.com/user-attachments/assets/1cafcd37-befe-46cf-aaf6-e0fb4a477d0c" alt="Team member portrait">
     </div>
   </div>
 </section>
